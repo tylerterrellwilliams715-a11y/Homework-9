@@ -1,0 +1,112 @@
+<!DOCTYPE HTML>
+<html lang="en">
+	<head>
+		<title>Tyler's Hobbies</title>
+		<link rel="stylesheet" href="NewStyle.css">
+	</head>
+	<body>
+	<header class="header-flex">
+		<h1>Tyler's Hobbies</h1>
+		<p>Some of the hobbies I enjoy in my free time: planting, gaming (Apex Legends), playing the violin, and drawing.</p>
+	</header>
+
+	<nav class="nav-flex">
+		<a href="#item1">Planting &amp; Apex</a>
+		<a href="#item2">Violin &amp; Drawing</a>
+		<a href="#item3">Hobby Pic</a>
+		<a href="#item4">Message</a>
+	</nav>
+
+	<div class="tables-flex">
+		<div id="item1" class="grid-item">
+			<h1>Planting &amp; Apex Legends</h1>
+			<p>Planting is a calm hobby that gives me something steady to take care of and watch grow over time.</p>
+			<p>When I want something faster paced, I hop on Apex Legends to play a few matches.</p>
+		</div>
+
+		<div id="item2" class="grid-item">
+			<h1>Playing the Violin &amp; Drawing</h1>
+			<p>Playing the violin lets me focus on practice and sound, while drawing is a great way to sketch out ideas and be creative.</p>
+			<p>Switching between music, art, plants, and gaming keeps my free time balanced.</p>
+		</div>
+
+		<div id="item3" class="grid-item">
+			<img src="star.png" alt="Hobby icon" width="64">
+			<p>Between tending plants, queueing up in Apex Legends, practicing violin, and drawing, there's always something to do.</p>
+		</div>
+
+		<div id="item4" class="grid-item">
+			<p>Have a hobby of your own or want to chat about any of these?</p>
+			<div id="item4" class="grid-item">
+			<h1>Contact Me</h1>
+			<p>Send a message about planting, Apex Legends, violin, or drawing.</p>
+
+			<form id="contact-form" novalidate>
+				<p>
+					<label for="fullname">Name:</label><br>
+					<input type="text" id="fullname" name="fullname" placeholder="First Last">
+				</p>
+
+				<p>
+					<label for="email">Email:</label><br>
+					<input type="email" id="email" name="email" placeholder="you@example.com">
+				</p>
+
+				<p>
+					<label for="message">Message (max 300 characters):</label><br>
+					<textarea id="message" name="message" rows="4" maxlength="300"></textarea>
+				</p>
+
+				<button type="submit">Send Message</button>
+				<p id="form-error" class="error-text hidden"></p>
+				<p id="form-success" class="success-text hidden"></p>
+			</form>
+		</div>
+
+			<form>
+				<label for="message">Message:</label>
+				<input type="textarea" id="message" name="message">
+			</form>
+		</div>
+
+		<div id="search-section" class="grid-item">
+			<h1>Search My Hobbies</h1>
+			<input type="text" id="search-input" placeholder="Search hobbies...">
+			<button type="button" id="search-btn" onclick="searchHobbies()">Search</button>
+			<ul id="hobbies-list"></ul>
+		</div>
+	</div>
+
+	<footer>
+		<p>&copy; Website created by Tyler Williams for CSC 105 in 2026</p>
+	</footer>
+
+	<script src="script.js"></script>
+	</body>
+</html>
+
+<div id="item4" class="grid-item">
+			<h1>Send me a Message </h1>
+			<p>Send a message about planting, Apex Legends, violin, drawing or anything that you may find interesting.</p>
+
+			<form id="contact-form" novalidate>
+				<p>
+					<label for="fullname">Name:</label><br>
+					<input type="text" id="fullname" name="fullname" placeholder="First Last">
+				</p>
+
+				<p>
+					<label for="email">Email:</label><br>
+					<input type="email" id="email" name="email" placeholder="you@example.com">
+				</p>
+
+				<p>
+					<label for="message">Message (max 300 characters):</label><br>
+					<textarea id="message" name="message" rows="4" maxlength="300"></textarea>
+				</p>
+
+				<button type="submit">Send Message</button>
+				<p id="form-error" class="error-text hidden"></p>
+				<p id="form-success" class="success-text hidden"></p>
+			</form>
+		</div>
